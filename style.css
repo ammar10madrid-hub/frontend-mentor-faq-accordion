@@ -19,3 +19,47 @@ body {
     height: 300px;
     background: url(./assets/images/background-pattern-desktop.svg) center / cover no-repeat;
 }
+.card {
+    width: 600px;
+    padding: 2rem 2rem 1rem;
+    margin: -150px auto 0;
+    background-color: var(--White);
+    border-radius: 20px;
+    box-shadow: 0 3px 8px 3px hsla(292, 16%, 49%, 0.3);
+}
+.header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+.header h1 {
+    font-size: 3rem;
+    color: var(--Purple-950);
+}
+.header img {
+    width: 32px;
+}
+.accordion {
+    border-bottom: 1px solid var(--Purple-100);
+}
+.question-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    color: var(--Purple-950);
+    padding: 1.5rem 0;
+}
+.question-section:hover {
+    color: hsl(292, 40%, 49%);;
+}
+.answer {
+    color: var(--Purple-600);
+    height: 0px;
+    overflow: hidden;
+}
+.accordion:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
