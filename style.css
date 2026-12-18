@@ -81,3 +81,21 @@ body {
     height: auto;
     margin-bottom: 1.2rem;
 }
+
+@media (max-width: 640px) {
+    .hero {
+        height: 200px;
+        background: url(./assets/images/background-pattern-mobile.svg);
+    }
+    .card {
+        width: min(600px, 90%);
+        margin: -100px auto 0;
+        padding: 1.5rem;
+    }
+    .header h1 {
+        font-size: 2rem;
+    }
+    .question-section {
+        gap: 1rem;
+    }
+}
